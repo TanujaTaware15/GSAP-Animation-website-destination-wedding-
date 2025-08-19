@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="style.css">
+    <title>register page</title>
+</head>
+<body>
+    <div class="container2">
+        <form id="form1">
+            <h3>Enroll Now !!</h3>
+
+            <div class="form-field">
+                <label>Full Name</label>
+                <div class="input-field">
+                    <i class="ri-user-2-fill"></i>
+                    <input type="text" name="fullName"> 
+                </div>
+            </div>
+
+            <div class="form-field">
+                <label>Email</label>
+                <div class="input-field">
+                    <i class="ri-mail-open-fill"></i>
+                    <input type="email" name="email"> 
+                </div>
+            </div>
+
+            <div class="form-field">
+                <label>Mobile No.</label>
+                <div class="input-field">
+                    <i class="ri-phone-fill"></i>
+                    <input type="number" name="mobileNo"> 
+                </div>
+            </div>
+
+            <div class="form-field">
+                <label>Gender</label>
+                <div class="input-field">
+                    <i class="ri-calendar-fill"></i>
+                    <select name="gender">
+                        <option value="">Select</option>
+                        <option value="Male">Male</option>
+                        <option value="Female">Female</option>
+                    </select>
+                </div>
+            </div>
+
+            <p id="error">Error</p>
+            <button type="submit">Add Records</button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
